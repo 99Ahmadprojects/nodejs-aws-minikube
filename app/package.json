@@ -1,0 +1,20 @@
+{
+  "name": "nodejs-aws-minikube-app",
+  "version": "1.0.0",
+  "description": "Node.js app for AWS Free Tier + Docker + Minikube",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "docker",
+    "kubernetes"
+  ],
+  "author": "Ahmad",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
